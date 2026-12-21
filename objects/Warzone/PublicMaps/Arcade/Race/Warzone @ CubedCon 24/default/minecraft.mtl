@@ -1,0 +1,913 @@
+
+newmtl minecraft_block-azure_bluet
+Kd 0.6643 0.8020 0.4996
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/azure_bluet.png
+map_d tex/minecraft/block/azure_bluet_a.png
+d 0.99
+
+newmtl minecraft_block-magenta_wool
+Kd 0.7433 0.2697 0.7056
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/magenta_wool.png
+
+newmtl minecraft_block-purple_candle_lit
+Kd 0.4900 0.1315 0.5669
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/purple_candle_lit.png
+map_d tex/minecraft/block/purple_candle_lit_a.png
+d 0.99
+
+newmtl minecraft_block-brown_mushroom
+Kd 0.6020 0.4581 0.3627
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/brown_mushroom.png
+map_d tex/minecraft/block/brown_mushroom_a.png
+d 0.99
+
+newmtl minecraft_block-sculk
+Kd 0.0510 0.1095 0.1325
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/sculk.png
+
+newmtl minecraft_block-lectern_top
+Kd 0.6818 0.5402 0.3267
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lectern_top.png
+
+newmtl minecraft_block-water_still
+Kd 0.1680 0.3193 0.6148
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/water_still.png
+map_d tex/minecraft/block/water_still_a.png
+d 0.99
+
+newmtl minecraft_block-red_candle
+Kd 0.6006 0.1528 0.1417
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/red_candle.png
+map_d tex/minecraft/block/red_candle_a.png
+d 0.99
+
+newmtl minecraft_block-tube_coral
+Kd 0.1868 0.3272 0.7728
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tube_coral.png
+map_d tex/minecraft/block/tube_coral_a.png
+d 0.99
+
+newmtl minecraft_block-cave_vines_plant
+Kd 0.3458 0.3985 0.1496
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cave_vines_plant.png
+map_d tex/minecraft/block/cave_vines_plant_a.png
+d 0.99
+
+newmtl minecraft_block-cobblestone
+Kd 0.5011 0.4992 0.5004
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cobblestone.png
+
+newmtl minecraft_block-big_dripleaf_stem
+Kd 0.3584 0.4516 0.1802
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/big_dripleaf_stem.png
+map_d tex/minecraft/block/big_dripleaf_stem_a.png
+d 0.99
+
+newmtl minecraft_block-lectern_base
+Kd 0.6375 0.4744 0.2914
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lectern_base.png
+
+newmtl minecraft_block-oxidized_copper
+Kd 0.3232 0.6379 0.5210
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/oxidized_copper.png
+
+newmtl minecraft_block-polished_tuff
+Kd 0.3829 0.4084 0.3917
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/polished_tuff.png
+
+newmtl minecraft_block-magenta_concrete
+Kd 0.6636 0.1901 0.6244
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/magenta_concrete.png
+
+newmtl minecraft_block-dark_prismarine
+Kd 0.2034 0.3594 0.2978
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dark_prismarine.png
+
+newmtl minecraft_entity-skeleton-skeleton
+Kd 0.6590 0.6566 0.6585
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/entity/skeleton/skeleton.png
+map_d tex/minecraft/entity/skeleton/skeleton_a.png
+d 0.99
+
+newmtl minecraft_entity-decorated_pot-decorated_pot_base
+Kd 0.5461 0.3054 0.2496
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/entity/decorated_pot/decorated_pot_base.png
+map_d tex/minecraft/entity/decorated_pot/decorated_pot_base_a.png
+d 0.99
+
+newmtl minecraft_block-spruce_log_top
+Kd 0.4267 0.3152 0.1836
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_log_top.png
+
+newmtl minecraft_block-barrel_top
+Kd 0.5275 0.3943 0.2294
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/barrel_top.png
+
+newmtl minecraft_block-dark_oak_log
+Kd 0.2368 0.1826 0.1026
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dark_oak_log.png
+
+newmtl minecraft_block-moss_block
+Kd 0.3493 0.4303 0.1780
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/moss_block.png
+
+newmtl minecraft_block-muddy_mangrove_roots_top
+Kd 0.2746 0.2300 0.1770
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/muddy_mangrove_roots_top.png
+
+newmtl minecraft_block-tinted_glass
+Kd 0.1706 0.1527 0.1787
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tinted_glass.png
+map_d tex/minecraft/block/tinted_glass_a.png
+d 0.99
+
+newmtl minecraft_block-light_blue_wool
+Kd 0.2277 0.6865 0.8522
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/light_blue_wool.png
+
+newmtl minecraft_block-big_dripleaf_top
+Kd 0.4375 0.5563 0.2029
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/big_dripleaf_top.png
+map_d tex/minecraft/block/big_dripleaf_top_a.png
+d 0.99
+
+newmtl minecraft_block-cyan_glazed_terracotta
+Kd 0.2049 0.4656 0.4915
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cyan_glazed_terracotta.png
+
+newmtl minecraft_block-pink_tulip
+Kd 0.3888 0.6175 0.3072
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pink_tulip.png
+map_d tex/minecraft/block/pink_tulip_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_JorgeberrexMC_235eac362dab7bf6866ea917e594b82685ec3668327305f85ad63636f45c3330
+Kd 0.8608 0.7314 0.4934
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_JorgeberrexMC_235eac362dab7bf6866ea917e594b82685ec3668327305f85ad63636f45c3330.png
+map_d tex/jmc2obj/head/player_JorgeberrexMC_235eac362dab7bf6866ea917e594b82685ec3668327305f85ad63636f45c3330_a.png
+d 0.99
+
+newmtl minecraft_block-muddy_mangrove_roots_side
+Kd 0.2681 0.2304 0.1898
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/muddy_mangrove_roots_side.png
+
+newmtl minecraft_block-magenta_candle_lit
+Kd 0.7156 0.2738 0.6345
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/magenta_candle_lit.png
+map_d tex/minecraft/block/magenta_candle_lit_a.png
+d 0.99
+
+newmtl minecraft_block-oak_planks
+Kd 0.6361 0.5130 0.3083
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/oak_planks.png
+
+newmtl minecraft_block-lantern
+Kd 0.4181 0.3624 0.3324
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lantern.png
+map_d tex/minecraft/block/lantern_a.png
+d 0.99
+
+newmtl minecraft_block-oak_leaves
+Kd 0.2112 0.5280 0.0699
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/oak_leaves.png
+map_d tex/minecraft/block/oak_leaves_a.png
+d 0.99
+
+newmtl minecraft_block-cauldron_bottom
+Kd 0.1587 0.1587 0.1750
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cauldron_bottom.png
+map_d tex/minecraft/block/cauldron_bottom_a.png
+d 0.99
+
+newmtl minecraft_block-cyan_wool
+Kd 0.0833 0.5401 0.5700
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cyan_wool.png
+
+newmtl minecraft_block-dandelion
+Kd 0.5792 0.6755 0.1705
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dandelion.png
+map_d tex/minecraft/block/dandelion_a.png
+d 0.99
+
+newmtl minecraft_block-red_candle_lit
+Kd 0.7083 0.2560 0.1843
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/red_candle_lit.png
+map_d tex/minecraft/block/red_candle_lit_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_b0723c1ef3e6e51ec4fd396b6ba3894a7674be935f6edca583fb58cc94df8184
+Kd 0.8411 0.7004 0.2109
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_b0723c1ef3e6e51ec4fd396b6ba3894a7674be935f6edca583fb58cc94df8184.png
+map_d tex/jmc2obj/head/player_b0723c1ef3e6e51ec4fd396b6ba3894a7674be935f6edca583fb58cc94df8184_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_d1c21440dd920bf26377451ea731c7a0b875d7a65672ee543b9ac90e8d1a2916
+Kd 0.3715 0.2544 0.1866
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_d1c21440dd920bf26377451ea731c7a0b875d7a65672ee543b9ac90e8d1a2916.png
+map_d tex/jmc2obj/head/player_d1c21440dd920bf26377451ea731c7a0b875d7a65672ee543b9ac90e8d1a2916_a.png
+d 0.99
+
+newmtl minecraft_block-iron_chain
+Kd 0.2015 0.2272 0.2917
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/iron_chain.png
+map_d tex/minecraft/block/iron_chain_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_86bc18772acd343e6ab20103c4a9e42115f2248427ecbd20671d6cd24ee7ef8c
+Kd 0.8376 0.6973 0.2106
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_86bc18772acd343e6ab20103c4a9e42115f2248427ecbd20671d6cd24ee7ef8c.png
+map_d tex/jmc2obj/head/player_86bc18772acd343e6ab20103c4a9e42115f2248427ecbd20671d6cd24ee7ef8c_a.png
+d 0.99
+
+newmtl minecraft_block-mud
+Kd 0.2357 0.2254 0.2378
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/mud.png
+
+newmtl minecraft_block-gravel
+Kd 0.5174 0.4998 0.4961
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/gravel.png
+
+newmtl minecraft_block-chiseled_tuff_bricks_top
+Kd 0.4348 0.4470 0.4189
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_tuff_bricks_top.png
+
+newmtl minecraft_block-jungle_planks
+Kd 0.6292 0.4517 0.3168
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/jungle_planks.png
+
+newmtl minecraft_block-light_blue_candle_lit
+Kd 0.2739 0.6340 0.7912
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/light_blue_candle_lit.png
+map_d tex/minecraft/block/light_blue_candle_lit_a.png
+d 0.99
+
+newmtl minecraft_block-sculk_shrieker_top
+Kd 0.7798 0.8048 0.6649
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/sculk_shrieker_top.png
+map_d tex/minecraft/block/sculk_shrieker_top_a.png
+d 0.99
+
+newmtl minecraft_block-weathered_copper_bulb_lit
+Kd 0.6129 0.6162 0.3871
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/weathered_copper_bulb_lit.png
+
+newmtl minecraft_block-pink_petals
+Kd 0.9674 0.7083 0.8571
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pink_petals.png
+map_d tex/minecraft/block/pink_petals_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_c80594ea9a89f1abae74774afe608bfeefb013dee5a379633eb3d2e0f0801516
+Kd 0.3716 0.2543 0.1864
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_c80594ea9a89f1abae74774afe608bfeefb013dee5a379633eb3d2e0f0801516.png
+map_d tex/jmc2obj/head/player_c80594ea9a89f1abae74774afe608bfeefb013dee5a379633eb3d2e0f0801516_a.png
+d 0.99
+
+newmtl minecraft_block-flower_pot
+Kd 0.4868 0.2690 0.2095
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/flower_pot.png
+map_d tex/minecraft/block/flower_pot_a.png
+d 0.99
+
+newmtl minecraft_block-sculk_shrieker_side
+Kd 0.2946 0.3964 0.3742
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/sculk_shrieker_side.png
+map_d tex/minecraft/block/sculk_shrieker_side_a.png
+d 0.99
+
+newmtl minecraft_block-dark_oak_trapdoor
+Kd 0.2954 0.1945 0.0916
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dark_oak_trapdoor.png
+
+newmtl minecraft_block-yellow_concrete
+Kd 0.9451 0.6879 0.0841
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/yellow_concrete.png
+
+newmtl minecraft_block-bubble_coral
+Kd 0.6331 0.0937 0.6263
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/bubble_coral.png
+map_d tex/minecraft/block/bubble_coral_a.png
+d 0.99
+
+newmtl minecraft_block-torchflower
+Kd 0.3959 0.3969 0.3024
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/torchflower.png
+map_d tex/minecraft/block/torchflower_a.png
+d 0.99
+
+newmtl minecraft_block-coarse_dirt
+Kd 0.4684 0.3357 0.2329
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/coarse_dirt.png
+
+newmtl minecraft_block-cauldron_top
+Kd 0.2893 0.2852 0.2907
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cauldron_top.png
+map_d tex/minecraft/block/cauldron_top_a.png
+d 0.99
+
+newmtl minecraft_block-stone_bricks
+Kd 0.4802 0.4777 0.4802
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/stone_bricks.png
+
+newmtl minecraft_block-fire_coral_fan
+Kd 0.6226 0.1364 0.1787
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/fire_coral_fan.png
+map_d tex/minecraft/block/fire_coral_fan_a.png
+d 0.99
+
+newmtl minecraft_block-andesite
+Kd 0.5339 0.5344 0.5364
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/andesite.png
+
+newmtl minecraft_block-rooted_dirt
+Kd 0.5648 0.4062 0.3001
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/rooted_dirt.png
+
+newmtl minecraft_block-chiseled_tuff_bricks
+Kd 0.3879 0.4050 0.3747
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_tuff_bricks.png
+
+newmtl minecraft_block-horn_coral_fan
+Kd 0.8078 0.7176 0.2393
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/horn_coral_fan.png
+map_d tex/minecraft/block/horn_coral_fan_a.png
+d 0.99
+
+newmtl minecraft_block-packed_mud
+Kd 0.5587 0.4186 0.3133
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/packed_mud.png
+
+newmtl minecraft_block-pitcher_crop_top
+Kd 0.7607 0.6504 0.4052
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pitcher_crop_top.png
+map_d tex/minecraft/block/pitcher_crop_top_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_HeadDatabase_682ad1b9cb4dd21259c0d75aa315ff389c3cef752be3949338164bac84a96e
+Kd 0.1997 0.2016 0.2092
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_HeadDatabase_682ad1b9cb4dd21259c0d75aa315ff389c3cef752be3949338164bac84a96e.png
+map_d tex/jmc2obj/head/player_HeadDatabase_682ad1b9cb4dd21259c0d75aa315ff389c3cef752be3949338164bac84a96e_a.png
+d 0.99
+
+newmtl minecraft_block-cherry_log
+Kd 0.2146 0.1295 0.1741
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cherry_log.png
+
+newmtl minecraft_block-gilded_blackstone
+Kd 0.2181 0.1684 0.1503
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/gilded_blackstone.png
+
+newmtl minecraft_block-cauldron_inner
+Kd 0.1930 0.1922 0.2089
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cauldron_inner.png
+
+newmtl minecraft_block-chiseled_bookshelf_side
+Kd 0.6868 0.5554 0.3390
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_bookshelf_side.png
+
+newmtl minecraft_block-blue_concrete
+Kd 0.1747 0.1825 0.5624
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/blue_concrete.png
+
+newmtl minecraft_block-chiseled_bookshelf_occupied
+Kd 0.4758 0.3692 0.2744
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_bookshelf_occupied.png
+
+newmtl minecraft_block-water_flow
+Kd 0.1614 0.3047 0.5906
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/water_flow.png
+map_d tex/minecraft/block/water_flow_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_36de3314382b210b34e8c1b5d25ae4b75b849046e8ea0ef0e800a328baab5f7e
+Kd 0.3718 0.2554 0.1882
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_36de3314382b210b34e8c1b5d25ae4b75b849046e8ea0ef0e800a328baab5f7e.png
+map_d tex/jmc2obj/head/player_36de3314382b210b34e8c1b5d25ae4b75b849046e8ea0ef0e800a328baab5f7e_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_Drysu_d53575ecaab8e6bf23c95a2d631d92aafaf79e1ba4dc4ba8270ae6a53ca38c16
+Kd 0.2586 0.3523 0.4022
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_Drysu_d53575ecaab8e6bf23c95a2d631d92aafaf79e1ba4dc4ba8270ae6a53ca38c16.png
+map_d tex/jmc2obj/head/player_Drysu_d53575ecaab8e6bf23c95a2d631d92aafaf79e1ba4dc4ba8270ae6a53ca38c16_a.png
+d 0.99
+
+newmtl minecraft_block-cauldron_side
+Kd 0.2907 0.2877 0.2929
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cauldron_side.png
+
+newmtl minecraft_block-lectern_sides
+Kd 0.5879 0.4593 0.2648
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lectern_sides.png
+
+newmtl minecraft_block-pitcher_crop_bottom
+Kd 0.3940 0.2286 0.1440
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pitcher_crop_bottom.png
+map_d tex/minecraft/block/pitcher_crop_bottom_a.png
+d 0.99
+
+newmtl minecraft_block-azalea_plant
+Kd 0.3591 0.4304 0.1675
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/azalea_plant.png
+map_d tex/minecraft/block/azalea_plant_a.png
+d 0.99
+
+newmtl minecraft_block-spruce_door_bottom
+Kd 0.4152 0.3152 0.1916
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_door_bottom.png
+
+newmtl minecraft_block-flowering_azalea_side
+Kd 0.4355 0.4447 0.2878
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/flowering_azalea_side.png
+map_d tex/minecraft/block/flowering_azalea_side_a.png
+d 0.99
+
+newmtl minecraft_block-lectern_front
+Kd 0.5097 0.3954 0.2183
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lectern_front.png
+
+newmtl minecraft_block-big_dripleaf_side
+Kd 0.2954 0.3856 0.1739
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/big_dripleaf_side.png
+map_d tex/minecraft/block/big_dripleaf_side_a.png
+d 0.99
+
+newmtl minecraft_block-tuff
+Kd 0.4238 0.4280 0.4025
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tuff.png
+
+newmtl minecraft_block-purple_glazed_terracotta
+Kd 0.4307 0.1877 0.5975
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/purple_glazed_terracotta.png
+
+newmtl minecraft_block-spruce_log
+Kd 0.2307 0.1477 0.0663
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_log.png
+
+newmtl minecraft_block-chiseled_bookshelf_empty
+Kd 0.3540 0.2784 0.1632
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_bookshelf_empty.png
+
+newmtl minecraft_block-crimson_trapdoor
+Kd 0.4076 0.1989 0.2841
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/crimson_trapdoor.png
+map_d tex/minecraft/block/crimson_trapdoor_a.png
+d 0.99
+
+newmtl minecraft_block-purple_wool
+Kd 0.4779 0.1655 0.6765
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/purple_wool.png
+
+newmtl minecraft_block-big_dripleaf_tip
+Kd 0.3827 0.4890 0.1894
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/big_dripleaf_tip.png
+map_d tex/minecraft/block/big_dripleaf_tip_a.png
+d 0.99
+
+newmtl minecraft_block-short_grass
+Kd 0.1571 0.3982 0.0528
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/short_grass.png
+map_d tex/minecraft/block/short_grass_a.png
+d 0.99
+
+newmtl minecraft_block-black_candle_lit
+Kd 0.2900 0.1903 0.2032
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/black_candle_lit.png
+map_d tex/minecraft/block/black_candle_lit_a.png
+d 0.99
+
+newmtl minecraft_block-blackstone_top
+Kd 0.1665 0.1430 0.1646
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/blackstone_top.png
+
+newmtl minecraft_block-light_blue_concrete_powder
+Kd 0.2913 0.7087 0.8367
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/light_blue_concrete_powder.png
+
+newmtl minecraft_block-tall_grass_bottom
+Kd 0.1378 0.3507 0.0449
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tall_grass_bottom.png
+map_d tex/minecraft/block/tall_grass_bottom_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_HeadDatabase_16227036b8afed6935d53143d16488d39cf4fb73a671f2b2955e80fc9dfe458
+Kd 0.2006 0.2025 0.2102
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_HeadDatabase_16227036b8afed6935d53143d16488d39cf4fb73a671f2b2955e80fc9dfe458.png
+map_d tex/jmc2obj/head/player_HeadDatabase_16227036b8afed6935d53143d16488d39cf4fb73a671f2b2955e80fc9dfe458_a.png
+d 0.99
+
+newmtl minecraft_block-light_blue_glazed_terracotta
+Kd 0.3708 0.6456 0.8193
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/light_blue_glazed_terracotta.png
+
+newmtl minecraft_block-barrel_bottom
+Kd 0.4532 0.3350 0.1916
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/barrel_bottom.png
+
+newmtl jmc2obj_head-player_HeadDatabase_37aee9a75bf0df7897183015cca0b2a7d755c63388ff01752d5f4419fc645
+Kd 0.1997 0.2016 0.2093
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_HeadDatabase_37aee9a75bf0df7897183015cca0b2a7d755c63388ff01752d5f4419fc645.png
+map_d tex/jmc2obj/head/player_HeadDatabase_37aee9a75bf0df7897183015cca0b2a7d755c63388ff01752d5f4419fc645_a.png
+d 0.99
+
+newmtl minecraft_block-diorite
+Kd 0.7401 0.7390 0.7411
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/diorite.png
+
+newmtl minecraft_block-fern
+Kd 0.1332 0.3414 0.0444
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/fern.png
+map_d tex/minecraft/block/fern_a.png
+d 0.99
+
+newmtl minecraft_block-weathered_copper
+Kd 0.4247 0.6000 0.4328
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/weathered_copper.png
+
+newmtl minecraft_block-spruce_trapdoor
+Kd 0.4066 0.3100 0.1877
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_trapdoor.png
+
+newmtl minecraft_block-poppy
+Kd 0.5045 0.2542 0.1480
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/poppy.png
+map_d tex/minecraft/block/poppy_a.png
+d 0.99
+
+newmtl minecraft_block-snow
+Kd 0.9765 0.9970 0.9970
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/snow.png
+
+newmtl minecraft_block-suspicious_gravel_0
+Kd 0.5089 0.4906 0.4868
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/suspicious_gravel_0.png
+
+newmtl minecraft_block-grass_block_side
+Kd 0.4972 0.4201 0.2572
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/grass_block_side.png
+
+newmtl minecraft_block-chiseled_bookshelf_top
+Kd 0.6981 0.5671 0.3481
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/chiseled_bookshelf_top.png
+
+newmtl minecraft_block-stone
+Kd 0.7292 0.7292 0.7292
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/stone.png
+
+newmtl minecraft_block-dark_oak_log_top
+Kd 0.2654 0.1769 0.0877
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dark_oak_log_top.png
+
+newmtl minecraft_block-lily_pad
+Kd 0.0923 0.3724 0.1381
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/lily_pad.png
+map_d tex/minecraft/block/lily_pad_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_WarzoneBOT_a943409b5d97db596341a05808cf6d514a0dc6d4ede3cd8f9c5738ead89da9c
+Kd 0.1573 0.1673 0.1842
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_WarzoneBOT_a943409b5d97db596341a05808cf6d514a0dc6d4ede3cd8f9c5738ead89da9c.png
+map_d tex/jmc2obj/head/player_WarzoneBOT_a943409b5d97db596341a05808cf6d514a0dc6d4ede3cd8f9c5738ead89da9c_a.png
+d 0.99
+
+newmtl minecraft_block-oxidized_copper_bulb_lit
+Kd 0.5275 0.6058 0.4079
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/oxidized_copper_bulb_lit.png
+
+newmtl minecraft_block-crimson_planks
+Kd 0.3962 0.1913 0.2767
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/crimson_planks.png
+
+newmtl minecraft_block-seagrass
+Kd 0.2010 0.4956 0.0338
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/seagrass.png
+map_d tex/minecraft/block/seagrass_a.png
+d 0.99
+
+newmtl minecraft_block-tall_grass_top
+Kd 0.1626 0.4094 0.0538
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tall_grass_top.png
+map_d tex/minecraft/block/tall_grass_top_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_83911ce67d155efa6be1233e46d2519bea2fa8d455022332a507380054d0a269
+Kd 0.3714 0.2532 0.1847
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_83911ce67d155efa6be1233e46d2519bea2fa8d455022332a507380054d0a269.png
+map_d tex/jmc2obj/head/player_83911ce67d155efa6be1233e46d2519bea2fa8d455022332a507380054d0a269_a.png
+d 0.99
+
+newmtl minecraft_block-glow_lichen
+Kd 0.4406 0.5123 0.4768
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/glow_lichen.png
+map_d tex/minecraft/block/glow_lichen_a.png
+d 0.99
+
+newmtl minecraft_block-deepslate
+Kd 0.3142 0.3142 0.3239
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/deepslate.png
+
+newmtl minecraft_block-gray_concrete
+Kd 0.2142 0.2260 0.2416
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/gray_concrete.png
+
+newmtl minecraft_block-tuff_bricks
+Kd 0.3847 0.4025 0.3739
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/tuff_bricks.png
+
+newmtl jmc2obj_head-player_BennyDoesStuff_ebcc7d0d879dcbdcb64ba35ce18e5be8207ebff1a58ada674c95720121a430c5
+Kd 0.2955 0.2615 0.2629
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_BennyDoesStuff_ebcc7d0d879dcbdcb64ba35ce18e5be8207ebff1a58ada674c95720121a430c5.png
+map_d tex/jmc2obj/head/player_BennyDoesStuff_ebcc7d0d879dcbdcb64ba35ce18e5be8207ebff1a58ada674c95720121a430c5_a.png
+d 0.99
+
+newmtl minecraft_block-soul_lantern
+Kd 0.2780 0.3879 0.4488
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/soul_lantern.png
+map_d tex/minecraft/block/soul_lantern_a.png
+d 0.99
+
+newmtl minecraft_block-sea_pickle
+Kd 0.3545 0.3821 0.1552
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/sea_pickle.png
+map_d tex/minecraft/block/sea_pickle_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_e973dcbcbbde4ae487a584b50f17669730baa331bb688c2333ca78a22a5d7196
+Kd 0.3718 0.2554 0.1882
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_e973dcbcbbde4ae487a584b50f17669730baa331bb688c2333ca78a22a5d7196.png
+map_d tex/jmc2obj/head/player_e973dcbcbbde4ae487a584b50f17669730baa331bb688c2333ca78a22a5d7196_a.png
+d 0.99
+
+newmtl minecraft_block-ladder
+Kd 0.4888 0.3790 0.2144
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/ladder.png
+map_d tex/minecraft/block/ladder_a.png
+d 0.99
+
+newmtl minecraft_block-sculk_shrieker_inner_top
+Kd 0.1195 0.2141 0.2171
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/sculk_shrieker_inner_top.png
+
+newmtl minecraft_block-pink_petals_stem
+Kd 0.8353 0.8353 0.8353
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pink_petals_stem.png
+map_d tex/minecraft/block/pink_petals_stem_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_HeadDatabase_6a9b962d38389b7cb7a995cbef47f4ad5426a0c4af32a18626bcbb7de0f3a3b1
+Kd 0.3710 0.2517 0.1823
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_HeadDatabase_6a9b962d38389b7cb7a995cbef47f4ad5426a0c4af32a18626bcbb7de0f3a3b1.png
+map_d tex/jmc2obj/head/player_HeadDatabase_6a9b962d38389b7cb7a995cbef47f4ad5426a0c4af32a18626bcbb7de0f3a3b1_a.png
+d 0.99
+
+newmtl jmc2obj_head-player__Pear_5c3d6f09d279992ecd24370bb6cca6bbd36a331a1a0523ee084e2c6181604099
+Kd 0.3393 0.3976 0.3173
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player__Pear_5c3d6f09d279992ecd24370bb6cca6bbd36a331a1a0523ee084e2c6181604099.png
+map_d tex/jmc2obj/head/player__Pear_5c3d6f09d279992ecd24370bb6cca6bbd36a331a1a0523ee084e2c6181604099_a.png
+d 0.99
+
+newmtl minecraft_block-light_blue_concrete
+Kd 0.1396 0.5374 0.7801
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/light_blue_concrete.png
+
+newmtl minecraft_block-cherry_log_top
+Kd 0.7261 0.5531 0.5383
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cherry_log_top.png
+
+newmtl minecraft_block-pitcher_crop_side
+Kd 0.6992 0.4948 0.3175
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/pitcher_crop_side.png
+map_d tex/minecraft/block/pitcher_crop_side_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_Owehttamy_2cafb8d11464a9e62089c3f4cbc4ee8a8716d9d444d5f9fbf280167d2f02177b
+Kd 0.4630 0.3704 0.3372
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_Owehttamy_2cafb8d11464a9e62089c3f4cbc4ee8a8716d9d444d5f9fbf280167d2f02177b.png
+map_d tex/jmc2obj/head/player_Owehttamy_2cafb8d11464a9e62089c3f4cbc4ee8a8716d9d444d5f9fbf280167d2f02177b_a.png
+d 0.99
+
+newmtl minecraft_block-deepslate_top
+Kd 0.3420 0.3420 0.3507
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/deepslate_top.png
+
+newmtl minecraft_block-grass_block_top
+Kd 0.4936 0.7793 0.3069
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/grass_block_top.png
+
+newmtl minecraft_block-calcite
+Kd 0.8764 0.8803 0.8654
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/calcite.png
+
+newmtl minecraft_block-spruce_planks
+Kd 0.4507 0.3327 0.1904
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_planks.png
+
+newmtl minecraft_block-cyan_concrete_powder
+Kd 0.1437 0.5803 0.6163
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cyan_concrete_powder.png
+
+newmtl minecraft_block-nether_bricks
+Kd 0.1737 0.0858 0.1023
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/nether_bricks.png
+
+newmtl minecraft_block-cobweb
+Kd 0.8964 0.9145 0.9191
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cobweb.png
+map_d tex/minecraft/block/cobweb_a.png
+d 0.99
+
+newmtl minecraft_block-dark_oak_planks
+Kd 0.2614 0.1690 0.0793
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dark_oak_planks.png
+
+newmtl minecraft_entity-decorated_pot-decorated_pot_side
+Kd 0.5084 0.2848 0.2323
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/entity/decorated_pot/decorated_pot_side.png
+map_d tex/minecraft/entity/decorated_pot/decorated_pot_side_a.png
+d 0.99
+
+newmtl minecraft_block-spruce_door_top
+Kd 0.4176 0.3155 0.1908
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/spruce_door_top.png
+
+newmtl minecraft_block-cave_vines
+Kd 0.3546 0.4289 0.1600
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/cave_vines.png
+map_d tex/minecraft/block/cave_vines_a.png
+d 0.99
+
+newmtl minecraft_block-blue_orchid
+Kd 0.1855 0.6373 0.6599
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/blue_orchid.png
+map_d tex/minecraft/block/blue_orchid_a.png
+d 0.99
+
+newmtl jmc2obj_head-player_rockymine_ed01aa94db0c30a877c9c7c8eb0466183c08f080e1c83ec661e0f4211bfc9538
+Kd 0.3393 0.3517 0.1720
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/jmc2obj/head/player_rockymine_ed01aa94db0c30a877c9c7c8eb0466183c08f080e1c83ec661e0f4211bfc9538.png
+map_d tex/jmc2obj/head/player_rockymine_ed01aa94db0c30a877c9c7c8eb0466183c08f080e1c83ec661e0f4211bfc9538_a.png
+d 0.99
+
+newmtl minecraft_block-barrel_side
+Kd 0.4230 0.3189 0.1967
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/barrel_side.png
+
+newmtl minecraft_block-flowering_azalea_top
+Kd 0.4393 0.4782 0.2519
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/flowering_azalea_top.png
+
+newmtl minecraft_block-dirt
+Kd 0.5265 0.3776 0.2627
+Ks 0.0000 0.0000 0.0000
+map_Kd tex/minecraft/block/dirt.png
